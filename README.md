@@ -12,7 +12,7 @@ Neural networks are confidently wrong — they assign 99% certainty to misclassi
  
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1E8EzqNdjfmcCf6M2LV-OcsjD3CO2WTr3)
  
-Nothing to install. The notebook clones this repository, loads the committed logits and reproduces every table and figure. **Runtime → Change runtime type → T4 GPU** only if you intend to retrain; the analysis itself runs on CPU.
+Open the Colab link above. Nothing to install. The notebook clones this repository, loads the committed logits and reproduces every table and figure. **Runtime → Change runtime type → T4 GPU** only if you intend to retrain; the analysis itself runs on CPU.
  
 ### Or run it locally
 
