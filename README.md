@@ -2,9 +2,13 @@
 
 **CPTS 570 · Project 7** · Hung-Liang (Leon) Tsai · Oluwabusola Adeleke
 
+
 Neural networks are confidently wrong — they assign 99% certainty to misclassified images and to inputs they have never seen. We compare deep ensembles, MC dropout and temperature scaling across three datasets to find which gives confidence you can trust, and whether that signal detects out-of-distribution inputs.
 
 ---
+
+
+> **Report & Presentation:** Both the final report ([`Project7_final_report.pdf`](Project7_final_report.pdf)) and the presentation ([`project7_ML_presentation.pptx`](project7_ML_presentation.pptx)) are located in the root directory of this repository.
 
 ## Quick start
  
